@@ -10,7 +10,7 @@ Collection elements can be either Markdown or HTML. Jekyll will convert it autom
 
 A collection element **must** starts with what is called YAML Fron Matter, which is a block of YAML formatted metadata.
 
-The YAML Front Matter is separated by three dashes in the beginning and the end and occurs at the very top of the document:
+The YAML Front Matter is separated by three dashes at the beginning and at the end and occurs at the very top of the document:
 
 
     ---

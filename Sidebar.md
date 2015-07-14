@@ -22,4 +22,4 @@ index | where to display the item
 
 ## Sorting
 
-News items are sorted by their 'index' value in descending order. Index distance should be relatively large, to allow easy item insertion.
+News items are sorted by their 'index' value in descending order. Distance between indexes should be relatively large, to allow easy item insertion.
