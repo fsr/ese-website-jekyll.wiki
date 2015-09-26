@@ -1,3 +1,5 @@
+**TL;DR:** Semantic versioning && major version == year the site served
+
 This repository in theory hosts the ESE-Website not only for this year, but upcoming years as well.
 
 In order to Keep track of the state of the site throughout those years it was agreed upon that git-tags are to be used to mark important milestones and snapshots of the site.
