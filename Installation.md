@@ -1,6 +1,10 @@
-Install jekyll with `gem install jekyll` (requires ruby)
+Install:
+   - **jekyll** with `gem install jekyll` (requires ruby)
+   - **npm**
+   - **nvm**
 
 Run webpack once on project setup with:
+   - `nvm use`
    - `npm install`
    - `./node_modules/.bin/webpack`
 
