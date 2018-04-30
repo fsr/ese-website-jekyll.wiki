@@ -1,10 +1,10 @@
 Install:
    - **jekyll** with `gem install jekyll` (requires ruby)
-   - **npm**
-   - **nvm**
+   - **npm** (node@v8.11.1)
+   - **nvm** (optional if node-version is v8.11.1)
 
 Run webpack once on project setup with:
-   - `nvm use`
+   - `nvm use` (optional if node-version already is v8.11.1)
    - `npm install`
    - `./node_modules/.bin/webpack`
 
