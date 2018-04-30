@@ -7,7 +7,7 @@ Installation:
    - `git clone git@github.com:fsr/ese-website.git`: clone the repository
    - `cd ese-website`: navigate into project-directory
    - `bundle install`: installs Jekyll and other Jekyll-dependencies (see `Gemfile`)
-   - `nvm use`: changes node-version to _v8.11.1_ (optional if node-version already is v8.11.1) (see `.nvmrc`)
+   - `nvm use`: changes node-version to _v8.11.1_ (you can skip this step if your installed node-version already is v8.11.1) (see `.nvmrc`)
    - `npm install`: installs jquery, sass, carousel, web pack, and others (see `package.json`)
    - `./node_modules/.bin/webpack`
 
